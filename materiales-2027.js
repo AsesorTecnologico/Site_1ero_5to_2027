@@ -72,7 +72,7 @@ const materiales2027 = {
             "tomo-vi": "https://drive.google.com/drive/folders/1QwCvA6lcPnF2sefULoNXn_lCuLF44LTv?usp=drive_link",
             "tomo-vii": "https://drive.google.com/drive/folders/1wxF3xeSmCT0LS4akkmy0HcKyoP77O2Xu?usp=drive_link",
             "tomo-viii": "https://drive.google.com/drive/folders/1Haft182ECkLRDX_uHklMpOA2twOwq4b1?usp=drive_link",
-        }
+        },
         11: { // Teatro
             "tomo-i": "https://drive.google.com/drive/folders/1ZItgXkqwNUcoUSXEr9EQvSLP1q_CL6ck?usp=drive_link",
             "tomo-ii": "https://drive.google.com/drive/folders/1SInA6kvNQ5pCW5e85CRNYj1J5pQE_RWR?usp=drive_link",
