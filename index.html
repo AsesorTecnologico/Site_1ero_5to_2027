@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aulas Regulares | Material académico</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="materiales-2026.js"></script>
+    <script defer src="materiales-2027.js"></script>
+    <script defer src="catalogo.js"></script>
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header class="hero">
+        <div class="container hero-inner">
+            <div class="school"><i class="fas fa-school" aria-hidden="true"></i> Colegio Saco Oliveros</div>
+            <h1>Aulas Regulares</h1>
+            <p>Material académico de 1.º a 5.º de Secundaria</p>
+        </div>
+    </header>
+
+    <main class="container portal">
+        <aside class="filters" aria-label="Filtros de materiales">
+            <section aria-labelledby="year-title">
+                <h2 class="selector-title" id="year-title">Año académico</h2>
+                <div class="selector-buttons" id="year-buttons"></div>
+            </section>
+            <section aria-labelledby="grade-title">
+                <h2 class="selector-title" id="grade-title">Grado</h2>
+                <div class="selector-buttons" id="grade-buttons"></div>
+            </section>
+        </aside>
+
+        <div class="results">
+            <div class="results-heading">
+                <button class="back-button" id="back-to-tomos" type="button" hidden>
+                    <i class="fas fa-arrow-left" aria-hidden="true"></i> Volver a los tomos
+                </button>
+                <h2 id="current-selector" tabindex="-1">Año 2026</h2>
+                <p id="courses-status" role="status"></p>
+            </div>
+            <section class="tomo-grid" id="tomo-selector" aria-label="Tomos" hidden></section>
+            <section class="course-grid" id="courses-container" aria-label="Cursos del tomo" hidden></section>
+            <noscript><p>Activa JavaScript para consultar los materiales.</p></noscript>
+        </div>
+    </main>
+
+    <footer class="site-footer"><div class="container">Colegio Saco Oliveros · Secundaria</div></footer>
+</body>
+</html>

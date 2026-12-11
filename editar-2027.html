@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Editar materiales 2027 | Aulas Regulares</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="materiales-2027.js"></script>
+    <script defer src="catalogo.js"></script>
+    <script defer src="editar-2027.js"></script>
+</head>
+<body>
+    <header class="hero">
+        <div class="container hero-inner">
+            <div class="school">Colegio Saco Oliveros</div>
+            <h1>Materiales 2027</h1>
+            <p>Registro de enlaces · Aulas Regulares</p>
+        </div>
+    </header>
+    <main class="container editor">
+        <form class="editor-panel" id="editor-form" novalidate>
+            <div class="editor-selects">
+                <label class="field">Año<input type="text" value="2027" readonly></label>
+                <label class="field">Grado<select id="edit-grade"></select></label>
+                <label class="field">Curso<select id="edit-course"></select></label>
+                <label class="field">Tomo<select id="edit-tomo"></select></label>
+            </div>
+            <label class="field course-url">Enlace del curso
+                <input type="url" id="edit-url" placeholder="https://drive.google.com/…" aria-describedby="url-help">
+            </label>
+            <p id="url-help">Usa un enlace por curso. Puedes pegar una carpeta de Drive que reúna todo el material del tomo.</p>
+            <div class="editor-actions">
+                <button class="primary-button" type="submit">Descargar configuración 2027</button>
+            </div>
+            <p id="editor-status" role="status"></p>
+            <p>Reemplaza <strong>materiales-2027.js</strong> en la carpeta del portal con la descarga. Recarga <strong>index.html</strong> para ver los materiales.</p>
+        </form>
+        <noscript><p>Activa JavaScript para editar los enlaces.</p></noscript>
+    </main>
+</body>
+</html>
